@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Awesome Multiplication Table</title>
+
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+
+</head>
+
+<body>
+    <div class="app" id="app">
+        <header>
+            <div class="brand">
+                <div class="logo">
+                    <img src="http://cdn-icons-png.flaticon.com/512/1702/1702342.png" alt="Logo" width="40" height="40">
+                </div>
+                <div>
+                    <h1>Awesome Multiplication Table for Kid's </h1>
+                    <p class="lead">Enter any number and generate a beautiful, interactive table.</p>
+                </div>
+            </div>
+
+            <div class="right">
+                <button id="themeToggle" class="small-btn" title="Toggle theme">Toggle theme</button>
+                <div class="tag" id="generatedInfo" aria-live="polite">Ready</div>
+            </div>
+        </header>
+
+        <div class="controls" role="region" aria-label="Controls">
+            <div class="field">
+                <label class="small">Number</label>
+                <input id="numberInput" type="number" inputmode="numeric" placeholder="e.g. 7" value="7" />
+            </div>
+
+            <div class="field">
+                <label class="small">Up to: <span id="limitVal">10</span></label>
+                <input id="limitRange" type="range" min="1" max="200" value="10" />
+            </div>
+
+            <div class="presets" aria-hidden="false">
+                <button class="small-btn" data-preset="5">×5</button>
+                <button class="small-btn" data-preset="10">×10</button>
+                <button class="small-btn" data-preset="12">×12</button>
+                <button class="small-btn" data-preset="20">×20</button>
+            </div>
+
+            <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+                <button id="generateBtn" class="btn" aria-label="Generate table">Generate</button>
+                <button id="clearBtn" class="btn ghost" aria-label="Clear">Clear</button>
+            </div>
+        </div>
+
+        <div class="table-wrap" id="tableWrap">
+            <div class="table-actions">
+                <div class="flex">
+                    <label class="view-label" style="margin-right:8px">View</label>
+                    <button id="viewGrid" class="small-btn active">Cards</button>
+                    <button id="viewTable" class="small-btn">Table</button>
+                </div>
+
+                <div class="spacer"></div>
+
+                <div class="flex">
+                    <button id="copyAll" class="small-btn" title="Copy table text">Copy</button>
+                </div>
+            </div>
+
+            <div id="tableContainer" aria-live="polite"></div>
+        </div>
+
+    </div>
+</body>
+<footer>
+    Tip: Hover a card to copy an expression. Use the slider to adjust range. Use the View buttons to switch
+    layout.
+    <div style="margin-top:8px;text-align:center;font-size:14px;color:var(--muted);">
+        ❤️ Made by <a class="footerlink" href="https://dcruz-portfolio.vercel.app/" target="_blank" rel="noopener">Saurabh Dcruz</a>
+    </div>
+</footer>
+
+</html>
